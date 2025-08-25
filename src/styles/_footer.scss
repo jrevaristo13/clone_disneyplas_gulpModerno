@@ -1,0 +1,47 @@
+  
+  @use"variaveis";
+  
+  
+  
+/* ================================================================= */
+/*          ESTILOS DO RODAPÉ (FOOTER) - VERSÃO FINAL                */
+/* ================================================================= */
+
+.footer {
+    background-color: #040714; /* Sua cor $bg-primary */
+    padding: 40px 0 20px;
+    border-top: 1px solid rgba(249, 249, 249, 0.1); /* Linha sutil de separação */
+    padding: 2vw 5.6vw;
+}
+
+.footer__logo {
+    max-width: 80%;
+    margin-bottom: 26px;
+}
+
+.footer__links {
+    margin-bottom: 16px;
+}
+
+.footer__links__item a {
+    color: #f9f9f9; /* Sua cor $text-color */
+    text-decoration: none;
+    padding: 8px 12px;
+    font-size: 14px;
+    display: inline-block;
+    transition: color 0.3s ease;
+}
+
+/* Efeito hover usando sua cor de destaque */
+.footer__links__item a:hover {
+    color: #cba013; /* Sua cor $text-color-muted */
+}
+
+.footer__text {
+    font-size: 12px;
+    line-height: 1.5;
+    /* Usando um cinza claro para o texto legal para melhor legibilidade */
+    color: #cacaca; 
+    margin-bottom: 8px;
+    padding: 0 5%; /* Evita que o texto encoste nas bordas */
+}

@@ -1,0 +1,49 @@
+
+@use "variaveis";
+
+
+
+
+.header {
+    // Estilo inicial do header
+    background-color: transparent; // Fundo transparente no topo
+    transition: background-color 0.4s ease; // Transição suave para a cor de fundo
+  
+
+    // Estilo do logo
+    &__logo img {
+        height: 50px; 
+        margin-top: -10px; // Ajuste para alinhar melhor o logo maior
+    }
+
+    // Estilos dos botões
+    &__button-small,
+    &__button-primary {
+        transition: all 0.4s ease; // Adiciona transição para todos os botões
+    }
+
+    &__button-small {
+        font-size: 0.9rem;
+    }
+
+    &__button-primary {
+        font-weight: bold;
+    }
+
+    // AQUI ESTÁ A MUDANÇA PRINCIPAL: O ESTADO QUANDO ROLADO
+    &.header--scrolled {
+        background-color: #040714; // Usa sua cor $bg-primary quando rolado
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5); // Adiciona uma sombra para destacar
+
+        // Oculta o botão "Assine agora" com uma animação suave
+        .header__button-small {
+            opacity: 0;
+            visibility: hidden;
+            width: 0;
+            padding: 0;
+            margin-right: 0 !important;
+        }
+    }
+    
+}
+
